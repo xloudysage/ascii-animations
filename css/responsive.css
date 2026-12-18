@@ -1,0 +1,95 @@
+@media (max-width:1100px){
+  :root{--left:234px;--right:234px}
+  .loaded header{gap:6px}
+  header nav button:not(#export) span,.stageBar .group svg{display:none}
+  .stageBar{margin:0 4px}
+  #filename{padding-left:10px}
+  .stageBar .group button{padding:0 5px}
+  .loaded .utilities{gap:0}
+  .group{gap:0}
+}
+@media (min-width:761px) and (max-width:930px){
+  :root{--left:210px;--right:210px}
+  .loaded .utilities a,.loaded .utilities i,.loaded #help{display:none}
+  #left,#right{max-width:28vw}
+  .resize{display:none}
+  .stageBar .group button{font-size:10px}
+  .stageBottom button{padding:0 6px}
+  details>.fields,.presetTools{padding-inline:12px}
+}
+@media(max-width:760px){
+  :root{--head:56px;--foot:43px}
+  #home{font-size:17px}
+  #home img{width:24px}
+  .utilities{gap:4px}
+  #introFoot{justify-content:center;font-size:10px}
+  #introFoot span:first-child{display:none}
+  #welcome{max-width:420px}
+  #drop{padding-block:34px}
+  h1{font-size:19px}
+  .actions{gap:8px;margin-top:24px}
+  .actions button{padding:0 12px;height:42px}
+  .formats{letter-spacing:0;font-size:10px}
+  body.loaded{--head:52px;--foot:55px}
+  .loaded #home{font-size:0;gap:0}
+  .loaded #home img{width:24px}
+  .loaded header{padding:0 9px}
+  .loaded .utilities,#options,#random,#stats,header nav i,.resize,.stageBar>button{display:none!important}
+  .loaded #mobile{display:flex!important;justify-content:space-evenly;border-top:1px solid var(--line);background:var(--panel);z-index:5}
+  #mobile button{height:100%;flex-direction:column;font-size:10px;gap:3px;flex:1}
+  #filename{padding-left:6px;font-size:10px}
+  #export{margin-left:2px;padding:0 9px}
+  .loaded header button{padding:0 6px;min-width:30px}
+  #workspace{grid-template-rows:52px minmax(0,1fr) 54px}
+  .stageBar{justify-content:center}
+  .stageBar .group svg{display:block}
+  .stageBar .group button{padding:0 10px}
+  .group button{height:33px}
+  #left,#right{display:none;position:absolute;bottom:0;width:100%;height:min(60dvh,530px);border:1px solid #333;border-bottom:0;border-radius:8px 8px 0 0;z-index:4;overscroll-behavior:contain}
+  body[data-sheet=left] #left,body[data-sheet=right] #right{display:block}
+  .panelHead{position:sticky;top:0;background:#101010;z-index:1;padding:6px 14px}
+  .sheetClose{display:flex}
+  input[type=range]{height:26px}
+  input[type=range]::-webkit-slider-thumb{width:16px;height:16px}
+  .slider input[type=number]{height:32px;font-size:13px}
+  .field span,.slider label,.swatch span,.check{font-size:12px}
+  select,textarea,input:not([type=range],[type=checkbox]){height:38px}
+  .presetTools button{height:38px;min-width:38px}
+  .stageBottom button{padding:0 10px}
+  .row{gap:6px}
+}
+@media(pointer:coarse){
+  #capture.touch{display:flex!important;margin-top:13px}
+  #pasteKey{display:none}
+}
+@media(max-width:390px){
+  .actions button{padding:0 10px;font-size:11px}
+  #export span,#filename{display:none}
+  .stageBar .group button{padding:0 6px}
+  .stageBottom button{padding:0 6px}
+  #body{padding:14px}
+}
+@media(max-height:510px){
+  :root,body.loaded{--head:42px;--foot:32px}
+  .loaded #mobile button{flex-direction:row}
+  #welcome{max-height:100%;overflow:auto}
+  #drop{padding:12px}
+  #drop .uploadSymbol,.formats{display:none}
+  h1{margin:0 0 4px;font-size:17px}
+  .actions,#capture.touch{margin-top:10px}
+  #workspace{grid-template-rows:44px minmax(0,1fr) 44px}
+}
+@media(max-height:510px) and (max-width:930px){
+  #workspace{grid-template-rows:42px 1fr 42px}
+  .group button{height:28px}
+}
+@media(max-width:760px){
+  body[data-sheet=left] #workspace,body[data-sheet=right] #workspace{margin-bottom:min(60dvh,530px);grid-template-rows:0 minmax(0,1fr) 0}
+  body[data-sheet=left] #workspace>:not(#stage),body[data-sheet=right] #workspace>:not(#stage){visibility:hidden}
+  body[data-sheet=left] #stage,body[data-sheet=right] #stage{grid-row:2}
+}
+@media(max-width:760px) and (max-height:510px){
+  #left,#right{width:min(320px,52%);height:100%}
+  body[data-sheet=left] #workspace,body[data-sheet=right] #workspace{margin-bottom:0;margin-right:min(320px,52%)}
+  #left,#right{right:0}
+}

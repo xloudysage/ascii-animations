@@ -1,0 +1,12 @@
+{
+  "name": "charcoal",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build": "node tests/bundle.js",
+    "test": "node --test tests/*.test.js",
+    "start": "node tests/serve.js",
+    "test:browser": "node tests/browser.js"
+  }
+}

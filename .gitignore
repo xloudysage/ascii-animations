@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+dist/
+coverage/
+*.log
+*.charcoal
+test-results/
+media/
+exports/
+.env
